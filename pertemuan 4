@@ -1,0 +1,28 @@
+# variabel dan tipe data
+nama_mahasisswa = "azmi"
+kelas = "C1"
+
+nama_mahasisswa =(input("masukkan nama:"))
+
+nilaiagama =int(input("masukkan nilai Agama:"))
+nilaipancasila =int(input("masukkan nilai Pancasila:"))
+nilaialgoritma =int(input("masukkan nilai Algoritma:"))
+nilaibasisdata =int(input("masukkan nilai Basis Data:"))
+nilaibahasainggris =int(input("masukkan nilai Bahasa Inggris:"))
+nilaibahasaindonesia =int(input("masukkan nilai Bahasa Indonesia:"))
+nilailogikainformatika =int(input("masukkan nilai Logika Informatika:"))
+rata_rata = (nilaiagama + nilaipancasila + nilaialgoritma + nilaibasisdata + nilaibahasainggris + nilaibahasaindonesia + nilaibahasaindonesia) / 7
+print (rata_rata)
+# penentuan nilai
+if rata_rata >=90 and rata_rata <=100:
+    print("nilai : A")
+elif rata_rata >=80 and rata_rata <=90:
+    print("nilai : B")
+elif rata_rata >=70 and rata_rata <=80:
+    print("nilai : C")    
+elif rata_rata >=60 and rata_rata <=70:
+    print("nilai : D")
+elif rata_rata >=50 and rata_rata <=60:
+    print("nilai : E")    
+else:
+    print("rata_rata lebih dari 100 atau dibawah 50")
