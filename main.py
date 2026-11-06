@@ -1,25 +1,77 @@
-# soal praktik gabungan aritmatika
+print("================================")
+print("     APLIKASI KASIR RESTORAN")
+print("================================")
 
-# input
+total = 0
 
-tugas = float(input("nilai tugas: "))
-uts = float(input("nilai UTS: "))
-uas = float(input("nilai UAS: "))
-kehadiran = float(input("kehadiran (%): "))
+while True:
+    print("\n===== MENU MAKANAN =====")
+    print("1. Bebek Goreng  - Rp25.000")
+    print("2. Mie Goreng     - Rp15.000")
+    print("3. Ayam Bakar  - Rp20.000")
+    print("4. Sate Kambing    - Rp30.000")
+    print("5. Bakso        - Rp18.000")
+    print("0. Selesai Memilih")
 
-# nilai akhir
+    pilihan = int(input("\nPilih menu (0-5): "))
 
-nilai_akhir = (0.20 * tugas) + (0.30 * uts) + (0.50 * uas)
+    if pilihan == 0:
+        break
 
-# status
+    elif pilihan == 1:
+        nama = "Bebek Goreng"
+        harga = 25000
 
-if nilai_akhir >= 85 and kehadiran >= 90 and nilai_akhir % 2 == 0:
-    status = "LULUS DENGAN PREDIKAT"
-elif nilai_akhir >= 75 and kehadiran >= 80:
-    status = "LULUS"
+    elif pilihan == 2:
+        nama = "Mie Goreng"
+        harga = 15000
+
+    elif pilihan == 3:
+        nama = "Ayam Bakar"
+        harga = 20000
+
+    elif pilihan == 4:
+        nama = "Sate Kambing"
+        harga = 30000
+
+    elif pilihan == 5:
+        nama = "Bakso"
+        harga = 18000
+
+    else:
+        print("Pilihan tidak tersedia!")
+        continue
+
+    jumlah = int(input("Masukkan jumlah pesanan: "))
+
+    if jumlah <= 0:
+        print("Jumlah pesanan harus lebih dari 0!")
+        continue
+
+    subtotal = harga * jumlah
+    total += subtotal
+
+    print("Menu:", nama)
+    print("Subtotal: Rp", subtotal)
+    print("Total sementara: Rp", total)
+
+# Menghitung diskon
+if total > 200000:
+    diskon = 20
 else:
-    status = "BELUM LULUS"
+    diskon = 0
 
-# output 
-print("nilai akhir : ", nilai_akhir)
-print("status :",status)
+potongan = total * diskon / 100
+total_bayar = total - potongan
+
+# Menampilkan struk
+print("\n================================")
+print("       STRUK PEMBAYARAN")
+print("================================")
+print("Total Belanja : Rp", total)
+print("Diskon        :", diskon, "%")
+print("Potongan      : Rp", int(potongan))
+print("Total Bayar   : Rp", int(total_bayar))
+print("================================")
+print("        TERIMA KASIH!")
+print("================================")
