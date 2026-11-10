@@ -1,0 +1,27 @@
+nama = input("Nama : ")
+
+if nama.lower()=="andi":
+    target = 70
+elif nama.lower()=="budi":
+    target = 75
+elif nama.lower()=="citra":
+    target = 80
+else:
+    print("Nama mahasisswa tidak dikenali.")
+    target = None
+
+if target is not None:
+    percobaan = 0
+    lulus = False
+
+while percobaan <3:
+    percobaan += 1
+    nilai = int(input(f"nilai {percobaan} :"))
+
+if nilai >=target:
+    lulus = True
+
+if lulus:
+    print(f"\n{nama} berhasil lulus setelah {percobaan} kali percobaan!")
+else:
+    print(f"\n{nama} tidak lulus setelah 3 kali percobaan!")
