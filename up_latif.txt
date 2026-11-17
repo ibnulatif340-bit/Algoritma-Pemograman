@@ -1,0 +1,43 @@
+while True:
+    nama = input("Nama pelanggan: ")
+
+    print("\nJenis Tiket:")
+    print("1. Reguler - Rp35.000")
+    print("2. VIP - Rp50.000")
+    print("1. Premium - Rp75.000")
+
+    jenis = input("pilih jenis tiket: ")
+    jumlah = int(input("jumlah tiket: "))
+
+    if jenis == "1":
+        harga = 35000
+        tiket = "Reguler"
+    elif jenis == "2":
+            harga = 50000
+            tiket = "VIP"
+    elif jenis == "3":
+            harga = 75000
+            tiket = "Premium"
+    else:
+          print("Jenis tiket tidak valid!")
+          continue
+    total = harga * jumlah
+    if jumlah > 3:
+        diskon = total * 10 / 100
+    else:
+          diskon = 0
+    bayar = total - diskon
+
+    print("\n=== STRUK PEMESANAN ===")
+    print("Nama:", nama)
+    print("Jenis tiket:", tiket)
+    print("Jumlah tiket:", jumlah)
+    print("Total harga: Rp", total)
+    print("Diskon: Rp", int(diskon))
+    print("Total pembayaran: Rp", int(bayar))
+
+    lagi = input("\nPesan pelanggan berikutnya? (y/n): ")
+    if lagi.lower() != "y":
+          break
+
+print("Terima kasih telah memesan!")
